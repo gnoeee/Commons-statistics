@@ -1,9 +1,9 @@
 {
   "source": "https://commons.wikimedia.org/wiki/Special:MediaStatistics",
-  "updated": "2026-12-30T10:22:11Z",
+  "updated": "2026-12-31T10:16:30Z",
   "totals": {
-    "files": 151994695,
-    "size_bytes": 1183307419945494
+    "files": 152215489,
+    "size_bytes": 1184404952425593
   },
   "entries": [
     {
@@ -12,7 +12,7 @@
       "category": "bitmap",
       "category_label": "Bitmap images",
       "files": 11,
-      "percent": 7.24e-06,
+      "percent": 7.23e-06,
       "size_bytes": 116730460,
       "size_percent": 9.86e-06
     },
@@ -21,29 +21,29 @@
       "ext": ".xcf",
       "category": "bitmap",
       "category_label": "Bitmap images",
-      "files": 1729,
+      "files": 1731,
       "percent": 0.00114,
-      "size_bytes": 14493364731,
-      "size_percent": 0.00122
+      "size_bytes": 14512023683,
+      "size_percent": 0.00123
     },
     {
       "mime": "image/webp",
       "ext": ".webp",
       "category": "bitmap",
       "category_label": "Bitmap images",
-      "files": 91881,
-      "percent": 0.0605,
-      "size_bytes": 49399269209,
-      "size_percent": 0.00417
+      "files": 93664,
+      "percent": 0.0615,
+      "size_bytes": 49461247074,
+      "size_percent": 0.00418
     },
     {
       "mime": "image/gif",
       "ext": ".gif",
       "category": "bitmap",
       "category_label": "Bitmap images",
-      "files": 413891,
+      "files": 413973,
       "percent": 0.272,
-      "size_bytes": 1478131580846,
+      "size_bytes": 1480375624261,
       "size_percent": 0.125
     },
     {
@@ -51,9 +51,9 @@
       "ext": ".tiff, .tif",
       "category": "bitmap",
       "category_label": "Bitmap images",
-      "files": 4963662,
-      "percent": 3.27,
-      "size_bytes": 409717866235473,
+      "files": 4964197,
+      "percent": 3.26,
+      "size_bytes": 409811428505794,
       "size_percent": 34.6
     },
     {
@@ -61,9 +61,9 @@
       "ext": ".png, .apng",
       "category": "bitmap",
       "category_label": "Bitmap images",
-      "files": 5676832,
+      "files": 5683583,
       "percent": 3.73,
-      "size_bytes": 24858456908691,
+      "size_bytes": 24883619125938,
       "size_percent": 2.1
     },
     {
@@ -71,9 +71,9 @@
       "ext": ".jpeg, .jpg, .jpe, .jps",
       "category": "bitmap",
       "category_label": "Bitmap images",
-      "files": 122790036,
+      "files": 122943178,
       "percent": 80.8,
-      "size_bytes": 442913067540914,
+      "size_bytes": 443325269345498,
       "size_percent": 37.4
     },
     {
@@ -81,10 +81,10 @@
       "ext": ".svg",
       "category": "drawing",
       "category_label": "Drawings (vector images)",
-      "files": 5515556,
-      "percent": 3.63,
-      "size_bytes": 1366116452367,
-      "size_percent": 0.115
+      "files": 5535206,
+      "percent": 3.64,
+      "size_bytes": 1368464426012,
+      "size_percent": 0.116
     },
     {
       "mime": "audio/webm",
@@ -92,7 +92,7 @@
       "category": "audio",
       "category_label": "Audio",
       "files": 361,
-      "percent": 0.000238,
+      "percent": 0.000237,
       "size_bytes": 6192928100,
       "size_percent": 0.000523
     },
@@ -102,7 +102,7 @@
       "category": "audio",
       "category_label": "Audio",
       "files": 7143,
-      "percent": 0.0047,
+      "percent": 0.00469,
       "size_bytes": 30290001,
       "size_percent": 2.56e-06
     },
@@ -111,9 +111,9 @@
       "ext": ".flac",
       "category": "audio",
       "category_label": "Audio",
-      "files": 16576,
+      "files": 16577,
       "percent": 0.0109,
-      "size_bytes": 55432319453,
+      "size_bytes": 55433262007,
       "size_percent": 0.00468
     },
     {
@@ -131,9 +131,9 @@
       "ext": ".mpga, .mpa, .mp2, .mp3",
       "category": "audio",
       "category_label": "Audio",
-      "files": 52070,
-      "percent": 0.0343,
-      "size_bytes": 838042446307,
+      "files": 52078,
+      "percent": 0.0342,
+      "size_bytes": 838401620563,
       "size_percent": 0.0708
     },
     {
@@ -141,19 +141,19 @@
       "ext": ".wav",
       "category": "audio",
       "category_label": "Audio",
-      "files": 1741837,
+      "files": 1742974,
       "percent": 1.15,
-      "size_bytes": 790207544659,
-      "size_percent": 0.0668
+      "size_bytes": 791889904157,
+      "size_percent": 0.0669
     },
     {
       "mime": "application/ogg",
       "ext": ".ogx, .ogg, .ogm, .ogv, .oga, .spx, .opus",
       "category": "audio",
       "category_label": "Audio",
-      "files": 2670492,
-      "percent": 1.76,
-      "size_bytes": 883034015473,
+      "files": 2670974,
+      "percent": 1.75,
+      "size_bytes": 883601689682,
       "size_percent": 0.0746
     },
     {
@@ -162,7 +162,7 @@
       "category": "video",
       "category_label": "Videos",
       "files": 2,
-      "percent": 1.32e-06,
+      "percent": 1.31e-06,
       "size_bytes": 137513163,
       "size_percent": 1.16e-05
     },
@@ -171,9 +171,9 @@
       "ext": ".mpg, .mpeg, .mpe",
       "category": "video",
       "category_label": "Videos",
-      "files": 1197,
+      "files": 1199,
       "percent": 0.000788,
-      "size_bytes": 234313703183,
+      "size_bytes": 234766720783,
       "size_percent": 0.0198
     },
     {
@@ -181,19 +181,19 @@
       "ext": ".ogx, .ogg, .ogm, .ogv, .oga, .spx, .opus",
       "category": "video",
       "category_label": "Videos",
-      "files": 158876,
-      "percent": 0.105,
-      "size_bytes": 3238098972251,
-      "size_percent": 0.274
+      "files": 158946,
+      "percent": 0.104,
+      "size_bytes": 3238637852112,
+      "size_percent": 0.273
     },
     {
       "mime": "video/webm",
       "ext": ".webm",
       "category": "video",
       "category_label": "Videos",
-      "files": 264563,
+      "files": 265093,
       "percent": 0.174,
-      "size_bytes": 44895423116101,
+      "size_bytes": 44920801649112,
       "size_percent": 3.79
     },
     {
@@ -201,9 +201,9 @@
       "ext": ".djvu, .djv",
       "category": "office",
       "category_label": "Office",
-      "files": 372486,
+      "files": 372516,
       "percent": 0.245,
-      "size_bytes": 4435571102418,
+      "size_bytes": 4436817356076,
       "size_percent": 0.375
     },
     {
@@ -211,9 +211,9 @@
       "ext": ".pdf",
       "category": "office",
       "category_label": "Office",
-      "files": 7225091,
-      "percent": 4.75,
-      "size_bytes": 247048195409105,
+      "files": 7261614,
+      "percent": 4.77,
+      "size_bytes": 247579638590584,
       "size_percent": 20.9
     },
     {
@@ -221,9 +221,9 @@
       "ext": ".stl",
       "category": "3d",
       "category_label": "3D",
-      "files": 12249,
-      "percent": 0.00806,
-      "size_bytes": 331141312016,
+      "files": 12315,
+      "percent": 0.00809,
+      "size_bytes": 331404829960,
       "size_percent": 0.028
     }
   ]
